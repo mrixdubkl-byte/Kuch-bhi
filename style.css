@@ -1,0 +1,97 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101323;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+header {
+    padding: 20px 0;
+}
+
+header h1 {
+    color: #9b8cff;
+    font-size: 30px;
+}
+
+header p {
+    color: #aaa;
+    margin-top: 5px;
+}
+
+.welcome {
+    background: #242b49;
+    padding: 22px;
+    border-radius: 15px;
+    margin: 20px 0;
+}
+
+.welcome p {
+    color: #bbb;
+    margin-top: 10px;
+}
+
+.cards {
+    display: grid;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.card {
+    background: #20263d;
+    padding: 22px;
+    border-radius: 14px;
+    cursor: pointer;
+}
+
+.card h3 {
+    color: #b5aaff;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #aaa;
+}
+
+.progress {
+    background: #20263d;
+    padding: 20px;
+    border-radius: 14px;
+    margin: 25px 0;
+}
+
+.progress p {
+    margin: 12px 0;
+}
+
+.bar {
+    background: #414762;
+    height: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progressFill {
+    background: #9b8cff;
+    height: 100%;
+    width: 0%;
+    transition: 0.3s;
+}
+
+button {
+    background: #8975ff;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+}
