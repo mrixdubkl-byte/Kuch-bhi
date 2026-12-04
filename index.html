@@ -4,24 +4,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CodeLearn</title>
+
+    <title>CodeLearn - Learn Coding</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
     <header>
         <h1>CodeLearn</h1>
         <p>Learn coding from zero.</p>
     </header>
 
-    <main>
+    <main id="homePage">
+
         <section class="welcome">
             <h2>Welcome, Programmer! 👋</h2>
             <p>Your coding journey starts here.</p>
         </section>
 
-        <h2>My Learning</h2>
+        <h2 class="section-title">My Learning</h2>
 
         <section class="cards">
+
             <div class="card" onclick="openPage('Python')">
                 <h3>🐍 Python</h3>
                 <p>Learn Python basics.</p>
@@ -36,21 +42,96 @@
                 <h3>⚡ JavaScript</h3>
                 <p>Make websites interactive.</p>
             </div>
+
         </section>
 
         <section class="progress">
             <h2>My Progress</h2>
-            <p id="progress">0% completed</p>
+
+            <p id="progressText">0% completed</p>
+
             <div class="bar">
                 <div id="progressFill"></div>
             </div>
         </section>
 
-        <button onclick="completeLesson()">
-            Complete First Lesson
-        </button>
     </main>
 
+    <section id="lessonPage" class="lesson-page" hidden>
+
+        <button class="back-button" onclick="goHome()">
+            ← Back to Home
+        </button>
+
+        <h1 id="lessonTitle">Python Basics</h1>
+
+        <div class="lesson-card">
+
+            <h2>Lesson 1: Introduction</h2>
+
+            <p>
+                Python is a programming language.
+                We can use it to build software,
+                automate tasks and much more.
+            </p>
+
+            <h3>Your first Python code:</h3>
+
+            <pre><code>print("Hello World!")</code></pre>
+
+            <p>
+                The print() function displays
+                something on the screen.
+            </p>
+
+            <h3>Example:</h3>
+
+            <pre><code>print("I am learning Python")</code></pre>
+
+            <div class="output">
+                <strong>Output:</strong>
+                <p>I am learning Python</p>
+            </div>
+
+        </div>
+
+        <div class="quiz-card">
+
+            <h2>Quick Quiz 🧠</h2>
+
+            <p>What does print() do in Python?</p>
+
+            <button class="answer" onclick="checkAnswer(false)">
+                A. Deletes code
+            </button>
+
+            <button class="answer" onclick="checkAnswer(true)">
+                B. Displays output
+            </button>
+
+            <button class="answer" onclick="checkAnswer(false)">
+                C. Creates a folder
+            </button>
+
+            <p id="quizResult"></p>
+
+        </div>
+
+        <button
+            id="completeButton"
+            class="complete-button"
+            onclick="completeLesson()"
+        >
+            Complete Lesson
+        </button>
+
+    </section>
+
+    <footer>
+        <p>Made with ❤️ using HTML, CSS and JavaScript.</p>
+    </footer>
+
     <script src="script.js"></script>
+
 </body>
 </html>
