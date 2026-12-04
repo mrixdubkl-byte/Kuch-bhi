@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeLearn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>CodeLearn</h1>
+        <p>Learn coding from zero.</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Welcome, Programmer! 👋</h2>
+            <p>Your coding journey starts here.</p>
+        </section>
+
+        <h2>My Learning</h2>
+
+        <section class="cards">
+            <div class="card" onclick="openPage('Python')">
+                <h3>🐍 Python</h3>
+                <p>Learn Python basics.</p>
+            </div>
+
+            <div class="card" onclick="openPage('HTML')">
+                <h3>🌐 HTML</h3>
+                <p>Build web pages.</p>
+            </div>
+
+            <div class="card" onclick="openPage('JavaScript')">
+                <h3>⚡ JavaScript</h3>
+                <p>Make websites interactive.</p>
+            </div>
+        </section>
+
+        <section class="progress">
+            <h2>My Progress</h2>
+            <p id="progress">0% completed</p>
+            <div class="bar">
+                <div id="progressFill"></div>
+            </div>
+        </section>
+
+        <button onclick="completeLesson()">
+            Complete First Lesson
+        </button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
